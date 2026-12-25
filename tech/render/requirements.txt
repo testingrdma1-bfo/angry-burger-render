@@ -3,3 +3,4 @@ soundfile==0.14.0
 faster-whisper==1.2.1
 numpy==2.5.5
 opencv-python-headless==5.1.0.95
+pillow==13.0.0

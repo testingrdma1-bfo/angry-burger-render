@@ -1,0 +1,34 @@
+{
+  "scene_file": "scene/test_scene.json",
+  "work_dir": "work",
+  "tools_dir": "tools",
+  "models_dir": "models",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24
+  },
+  "tts": {
+    "model_file": "kokoro-v1.0.onnx",
+    "voices_file": "voices-v1.0.bin",
+    "sample_rate": 24000,
+    "gap_seconds": 0.35
+  },
+  "whisper": {
+    "model_size": "tiny.en",
+    "compute_type": "int8"
+  },
+  "rhubarb": {
+    "version": "1.13.0",
+    "recognizer": "pocketSphinx"
+  },
+  "assets": {
+    "rhubarb_url_base": "https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/",
+    "kokoro_url_base": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+  },
+  "checks": {
+    "min_own_speech_open_fraction": 0.6,
+    "max_other_speech_open_fraction": 0.1,
+    "max_duration_mismatch_seconds": 0.15
+  }
+}
